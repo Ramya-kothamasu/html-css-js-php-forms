@@ -1,0 +1,113 @@
+ /* ===== GENERAL BODY STYLES ===== */
+body {
+  font-family: Arial, sans-serif;       /* Set default font */
+  background-color: #f2f2f2;           /* Light grey background */
+  margin: 0;                           /* Remove default margin */
+  padding: 20px;                       /* Add padding around content */
+}
+
+/* ===== FORM CONTAINER ===== */
+form {
+  background-color: #ffffff;           /* White background for form */
+  max-width: 700px;                    /* Limit form width for better readability */
+  margin: auto;                        /* Center the form horizontally */
+  padding: 30px;                       /* Space inside form */
+  border-radius: 10px;                 /* Rounded corners */
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+  text-align: center;                  /* Center the form title */
+  color: #2c3e50;                      /* Dark blue-grey color */
+}
+
+/* ===== FIELDSETS ===== */
+fieldset {
+  border: 1px solid #ccc;              /* Light grey border */
+  border-radius: 8px;                  /* Slightly rounded corners */
+  padding: 20px;                       /* Inner spacing */
+  margin-bottom: 20px;                 /* Space between fieldsets */
+}
+
+legend {
+  font-weight: bold;                   /* Make legends bold */
+  color: #333;                         /* Dark grey color */
+}
+
+/* ===== LABELS ===== */
+label {
+  font-weight: 500;                    /* Medium weight text */
+  color: #444;                         /* Slightly dark text for labels */
+}
+
+/* ===== INPUTS, SELECT, TEXTAREA ===== */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="file"],
+select,
+textarea {
+  width: 100%;                         /* Full width inputs */
+  padding: 10px;                       /* Space inside inputs */
+  margin-top: 6px;                     /* Space above input */
+  margin-bottom: 16px;                 /* Space below input */
+  border: 1px solid #ccc;              /* Light grey border */
+  border-radius: 6px;                  /* Rounded corners */
+  box-sizing: border-box;              /* Include padding in width calculation */
+}
+
+/* ===== RADIO + CHECKBOX ALIGNMENT ===== */
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+  margin-right: 20px;                  /* Space between radio/checkbox options */
+}
+
+/* ===== REQUIRED FIELD STAR ===== */
+.required-star {
+  color: red;                          /* Red asterisk for required fields */
+}
+
+/* ===== SUBMIT BUTTON ===== */
+input[type="submit"] {
+  background-color: #3498db;           /* Blue button */
+  color: white;                        /* White text */
+  padding: 12px 20px;                  /* Button size */
+  border: none;                        /* No border */
+  border-radius: 6px;                  /* Rounded button */
+  cursor: pointer;                     /* Pointer cursor on hover */
+  font-size: 16px;                     /* Larger text */
+}
+
+input[type="submit"]:hover {
+  background-color: #2980b9;           /* Darker blue on hover */
+}
+
+/* ===== LINKS ===== */
+a {
+  color: #3498db;                      /* Blue links */
+  text-decoration: none;               /* Remove underline */
+}
+
+a:hover {
+  text-decoration: underline;          /* Underline on hover */
+}
+
+/* ===== TEXTAREA ===== */
+textarea {
+  resize: vertical;                    /* Allow vertical resize only */
+}
+
+/* ===== PARAGRAPH TEXT ===== */
+p {
+  color: #555;                         /* Medium grey text */
+}
+
+/* ===== INPUT FOCUS EFFECT ===== */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;                       /* Remove default outline */
+  border-color: #3498db;               /* Blue border on focus */
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.5); /* Subtle glow effect */
+}

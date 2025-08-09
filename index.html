@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+
+        <title>Robotics Car Cleaning Inquiry</title>
+
+        <!--Link to external css file-->
+        <link rel="stylesheet" href="index.css" />
+
+    </head>
+    <body>
+
+     	<form action="submit.php" method="post" autocomplete="on">
+            <h1>Robotics Car Cleaning Inquiry</h1>
+
+            <!-- Personal Information Section -->
+            <fieldset>
+
+                <legend>Personal Information</legend>
+
+                <div>
+
+                    <!--Full Name field-->
+                    <label for="name">Full Name : <span class="required-star"> * </span></label><br />
+                    <input type="text" id="name" name="name" required />
+
+                </div><br />
+
+                <div>
+
+                    <!--Email field-->
+                    <label for="email">Email : <span class="required-star"> * </span></label><br />
+                    <input type="email" id="email" name="email" required />
+
+                </div><br />
+
+                <div>
+
+                    <!--Phone Number field-->
+                    <label for="phone"> Phone Number : <span class="required-star"> * </span></label><br />
+                    <input type="tel" id="phone" name="phone" required pattern ="[0-9]{10}" placeholder="e.g., 9876543210"/>
+
+                </div><br />
+
+        `       <div>
+
+                    <!--Location field-->
+                    <label for="location"> Location : <span class="required-star"> * </span></label><br />
+                    <input type="text" id="location" name="location" required />
+
+                </div><br />
+
+            </fieldset>
+
+            <!-- Service Details -->
+            <div>
+
+                <h3>Required services :</h3>
+
+                <label for="service">Type of service : <span class="required-star"> * </span></label>
+
+                <select id="service" name="service" required>
+
+                    <option value="">--Select--</option>
+                    <option value="purchase">Purchase</option>
+                    <option value="interest">Interest</option>
+                    <option value="subscription">Subscription</option>
+                    <option value="support">Support</option>
+                    <option value="franchise">Franchise</option>
+
+                </select>
+
+            </div><br />
+
+            <div>
+                <!-- Dropdown for car type-->
+                <label for="cars">Type of vehicles : <span class="required-star"> * </span></label>
+
+                <select id="cars" name="cars" required>
+
+                    <option value="">--Select--</option>
+                    <option value="maruti">Maruti</option>
+                    <option value="swift 2020">Swift 2020</option>
+                    <option value="maruti-alto">Maruti Alto</option>
+                    <option value="maruti-swift2020">Maruti Swift 2020</option>
+                    <option value="hyundai">Hyundai i20</option>
+                    <option value="honda">Honda City</option>
+
+                </select>
+
+            </div><br />
+
+            <!-- Preferred Time -->
+            <fieldset>
+
+                <legend>Service Preferred :</legend>
+
+                <p>Preferred_time :</p>
+
+                <input type="radio" id="15-minutes" name="preferred_time" value="15-minutes" required/>
+                <label for="15-minutes">15 minutes</label>
+
+                <input type="radio" id="30-minutes" name="preferred_time"value="30-minutes"/>
+                <label for="30-minutes">30 minutes</label>
+
+                <input type="radio" id="45-minutes" name="preferred_time" value="45-minutes"/>
+                <label for="45-minutes">45 minutes</label>
+
+                <input type="radio" id="1-hour" name="preferred_time" value="1-hour" />
+                <label for="1-hour">1 hour</label><br />
+
+            </fieldset><br />
+
+            <!-- Frequency of Cleaning-->
+            <fieldset>
+
+                <legend>Frequency of Cleaning :</legend>
+
+                <input type="radio" id="everyday" name="frequency" value="everyday" required/>
+                <label for="everyday">Every day</label>
+
+                <input type="radio" id="once_a_week" name="frequency" value="once_a_week"/>
+                <label for="once_a_week">Once a week</label>
+
+                <input type="radio" id="twice_a_week" name="frequency" value="twice_a_week"/>
+                <label for="twice_a_week">Twice a week</label>
+
+                <input type="radio" id="monthly" name="frequency" value="monthly" />
+                <label for="monthly">Monthly</label>
+
+            </fieldset><br />
+
+            <!-- Lead Source + comment-->
+            <fieldset>
+
+                <legend>Lead Source :</legend><br />
+                <label for="source"> Source : <span class="required-star"> * </span></label>
+
+                <select id="source" name="source" required><br />
+
+                    <option value="">--Select--</option>
+                    <option value="instagram">Instagram</option>
+                    <option value="facebook">Facebook</option>
+                    <option value="whatsapp">Whatsapp</option>
+                    <option value="newspaper">News paper</option>
+                    <option value="friends">Friends</option>
+
+                </select><br />
+                <br />
+
+                <label for="comment">Comments : </label>
+
+                <textarea id="comment" name="comment"></textarea>
+
+            </fieldset><br />
+
+            <!-- File upload -->
+            <fieldset>
+
+                <legend>Upload Product photo</legend><br />
+
+                <label for="myfile"> Upload </label>
+
+                <input type="file" id="myfile" name="myfile" accept="image/*" aria-label="Upload product photo"/>
+
+            </fieldset><br />
+
+            <!-- Terms and Conditions-->
+            <fieldset>
+
+                <legend>Terms & Conditions</legend>
+
+                <p>
+                    By submitting this form, you agree to provide accurate and complete
+                    information. Please review our terms.
+                </p>
+
+                <label>
+                    <input type="checkbox" name="consent" id="consent" required />
+                    I agree to the above terms. I confirm that the information provided is
+                    accurate and complete to the best of my knowledge. I acknowledge that
+                    I have read and agree to the
+                    terms and Conditions
+
+                </label>
+
+            </fieldset>
+
+            <input type="submit" value="Submit Inquiry" class="submit-button" />
+        </form>
+
+        <script src="./index.js"></script>
+
+    </body>
+
+</html>
